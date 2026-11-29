@@ -7877,7 +7877,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 124.46 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -8754,7 +8754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 86.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -9070,7 +9070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 137.16 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -10127,7 +10127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 44.45 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -11152,7 +11152,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 113.03 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -11312,7 +11312,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 118.11 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -11394,7 +11394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 44.45 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -12193,7 +12193,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 123.19 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -12590,7 +12590,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 134.62 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -12748,7 +12748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-923"
 			(at 87.63 240.03 0)
 			(hide yes)
 			(show_name no)
