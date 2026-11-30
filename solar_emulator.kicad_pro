@@ -489,7 +489,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -709,7 +709,7 @@
         "uuid": "d8ff8312-ce26-4905-abd5-48c35bcc1ef8"
       }
     ],
-    "used_designators": "D19",
+    "used_designators": "#PWR34,#PWR36,#PWR39,#PWR64,D19,U12-13,C19-20",
     "variants": []
   },
   "sheets": [
