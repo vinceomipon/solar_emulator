@@ -3,4 +3,5 @@
 	(lib (name "custom_lib") (type "KiCad") (uri "C:/Users/Vince/OneDrive/Documents/KiCad/10.0/custom_lib/KiCADv6") (options "") (descr ""))
 	(lib (name "MCT6") (type "KiCad") (uri "${KIPRJMOD}/lib/ul_MCT6/KiCADv6/2026-11-01_22-13-32.kicad_sym") (options "") (descr ""))
 	(lib (name "TLP291-4_TP_E_") (type "KiCad") (uri "${KIPRJMOD}/lib/TLP291_4_TP_E_/TLP291-4_TP_E_.kicad_sym") (options "") (descr ""))
+	(lib (name "ul_HIP4081AIBZ") (type "KiCad") (uri "${KIPRJMOD}/lib/ul_HIP4081AIBZ/KiCADv6/2026-11-30_03-40-01.kicad_sym") (options "") (descr ""))
 )

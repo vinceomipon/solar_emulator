@@ -709,7 +709,7 @@
         "uuid": "d8ff8312-ce26-4905-abd5-48c35bcc1ef8"
       }
     ],
-    "used_designators": "#PWR34,#PWR36,#PWR39,#PWR64,D19,U12-13,C19-20",
+    "used_designators": "U8-9",
     "variants": []
   },
   "sheets": [

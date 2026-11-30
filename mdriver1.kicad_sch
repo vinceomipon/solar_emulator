@@ -2864,7 +2864,261 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "custom_lib:HIP4081AIPZ"
+		(symbol "power:+12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ul_HIP4081AIBZ:HIP4081AIBZ"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2883,7 +3137,7 @@
 					)
 				)
 			)
-			(property "Value" "HIP4081AIPZ"
+			(property "Value" "HIP4081AIBZ"
 				(at 20.32 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2893,7 +3147,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PDIP20_7P11X26P9_INR"
+			(property "Footprint" "SOIC20_7P60X13_INR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2905,7 +3159,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "HIP4081AIPZ"
+			(property "Datasheet" "HIP4081AIBZ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2938,7 +3192,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "HIP4081AIPZ"
+			(property "ki_keywords" "HIP4081AIBZ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2949,7 +3203,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "PDIP20_7P11X26P9_INR"
+			(property "ki_fp_filters" "SOIC20_7P60X13_INR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2960,7 +3214,7 @@
 					)
 				)
 			)
-			(symbol "HIP4081AIPZ_0_1"
+			(symbol "HIP4081AIBZ_0_1"
 				(polyline
 					(pts
 						(xy 7.62 5.08) (xy 7.62 -27.94)
@@ -3362,260 +3616,6 @@
 						)
 					)
 					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+12V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+12V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+12V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+12V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+12V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5555,7 +5555,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.2"
 			(at 213.0552 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -5598,142 +5598,6 @@
 			(project "solar_emulator"
 				(path "/d8ff8312-ce26-4905-abd5-48c35bcc1ef8/cc75a1f8-e6ae-48f2-984b-5a887c217935"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "custom_lib:HIP4081AIPZ")
-		(at 151.13 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "64b3ff61-6ff0-431a-af35-cbd2acc351c8")
-		(property "Reference" "U3"
-			(at 171.45 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "HIP4081AIPZ"
-			(at 171.45 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "Package_DIP:DIP-20_W7.62mm"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "HIP4081AIPZ"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "97a70f3a-bd68-4c0c-8507-75f7105d6c9c")
-		)
-		(pin "8"
-			(uuid "425a9c7b-bec0-4729-8ebf-a74f3f5569a3")
-		)
-		(pin "18"
-			(uuid "81b15e53-dd1e-4ee9-9a00-d518208d90bf")
-		)
-		(pin "11"
-			(uuid "aa019f4d-8291-4c4a-918e-63b25261a92f")
-		)
-		(pin "19"
-			(uuid "81157b9f-f7b7-486d-8d47-9506b7d90d51")
-		)
-		(pin "5"
-			(uuid "b3ed039d-6108-42c6-9f08-106df5b47704")
-		)
-		(pin "1"
-			(uuid "3e3dc57b-dead-4064-b2bf-cac9c12bb04a")
-		)
-		(pin "2"
-			(uuid "0a84c59e-1ae8-494a-80f6-6951617f3bf5")
-		)
-		(pin "4"
-			(uuid "c9abe7b7-6925-4842-aa1f-7f732dfedb49")
-		)
-		(pin "7"
-			(uuid "6d4707b2-5454-4bbd-b19b-9bd29ff52b97")
-		)
-		(pin "12"
-			(uuid "fde74a8b-ff15-41b2-af57-2869a8704a88")
-		)
-		(pin "9"
-			(uuid "ef28dae7-5a08-497a-85fe-6723699bb59b")
-		)
-		(pin "14"
-			(uuid "74a8ea19-1e6c-48fe-aac2-18b62e815b89")
-		)
-		(pin "13"
-			(uuid "3750fb9a-33cc-4fad-afa0-397e6f15d84c")
-		)
-		(pin "16"
-			(uuid "2daf0016-b069-4a20-b572-bba7527805af")
-		)
-		(pin "15"
-			(uuid "72d19b17-1149-4624-8b45-bf2ed1fec89f")
-		)
-		(pin "17"
-			(uuid "a6e8ff9b-7296-49ac-8eae-14fffddebc5c")
-		)
-		(pin "6"
-			(uuid "b045e3fb-f4fb-4c78-a1e2-fd55f9e12cca")
-		)
-		(pin "10"
-			(uuid "7f657669-8a7d-4340-ba21-1544382eaa91")
-		)
-		(pin "20"
-			(uuid "2fdc3db3-059c-49c6-9924-1949e827f945")
-		)
-		(instances
-			(project "solar_emulator"
-				(path "/d8ff8312-ce26-4905-abd5-48c35bcc1ef8/cc75a1f8-e6ae-48f2-984b-5a887c217935"
-					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -6373,6 +6237,142 @@
 			(project "solar_emulator"
 				(path "/d8ff8312-ce26-4905-abd5-48c35bcc1ef8/cc75a1f8-e6ae-48f2-984b-5a887c217935"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ul_HIP4081AIBZ:HIP4081AIBZ")
+		(at 151.13 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f32748e7-d0c4-4849-805c-a10438a38578")
+		(property "Reference" "U9"
+			(at 171.45 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "HIP4081AIBZ"
+			(at 171.45 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "HIP4081AIBZ"
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "619f933f-c90a-47ee-a887-3714db607632")
+		)
+		(pin "6"
+			(uuid "f495b802-c9af-4ac2-b8c8-5a1a3964f66a")
+		)
+		(pin "8"
+			(uuid "516fefaa-8414-46c8-8d58-0ccff1e1d812")
+		)
+		(pin "1"
+			(uuid "dac60652-fc22-41b9-9c5d-7e47f549fe7a")
+		)
+		(pin "2"
+			(uuid "0d600c46-29e1-4e4a-8119-1b6e4e6d27c6")
+		)
+		(pin "3"
+			(uuid "05eeda2c-895c-467d-9e18-407289697345")
+		)
+		(pin "5"
+			(uuid "e7186e6c-969c-4d7c-84b0-5b1c7ec9edbd")
+		)
+		(pin "7"
+			(uuid "5cccc1bb-ca0c-4181-a1ad-c36583ff409d")
+		)
+		(pin "12"
+			(uuid "4e651016-5679-44c1-a607-f712a02fa7ee")
+		)
+		(pin "14"
+			(uuid "2684a427-e505-43a5-a8fc-bc77ebf79b9a")
+		)
+		(pin "10"
+			(uuid "f4966ca8-a544-4753-807f-551f97192db4")
+		)
+		(pin "17"
+			(uuid "f86560ba-8261-4d79-ab4d-817e47a857cb")
+		)
+		(pin "16"
+			(uuid "4273524d-be18-4653-a242-df3db7e30210")
+		)
+		(pin "20"
+			(uuid "67776129-9a4f-4284-96ae-dd30bcba6a39")
+		)
+		(pin "13"
+			(uuid "41033870-ea61-4e04-8187-6947b6fdc284")
+		)
+		(pin "11"
+			(uuid "7400ef86-d062-4b9c-9bac-b1df6129124c")
+		)
+		(pin "18"
+			(uuid "32809529-22f9-44cf-81e3-86567811fa6e")
+		)
+		(pin "9"
+			(uuid "de2f1fc0-efc8-496e-8707-2379a88adac1")
+		)
+		(pin "15"
+			(uuid "0dc76570-8130-4157-a357-c818cd96c89b")
+		)
+		(pin "19"
+			(uuid "ee57ce50-6b9e-4a3e-9d40-37b9294ecba4")
+		)
+		(instances
+			(project "solar_emulator"
+				(path "/d8ff8312-ce26-4905-abd5-48c35bcc1ef8/cc75a1f8-e6ae-48f2-984b-5a887c217935"
+					(reference "U9")
 					(unit 1)
 				)
 			)
