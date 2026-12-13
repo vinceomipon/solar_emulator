@@ -2,3 +2,17 @@
 lib/
 *.txt.un~
 *.txt~
+
+# KiCAD backups and autosaves
+*-backups/
+*-bak
+*-bak*
+*.bak
+*.bck
+*.000
+*~
+~*
+_autosave-*
+\#auto_saved_files\#
+*-save.pro
+*-save.kicad_pcb
